@@ -14,6 +14,7 @@ Email: professiionaldev@gmail.com · WhatsApp: +91 96285 02881
 | 3 | `03-proposal-templates.md` | Pitches written for data jobs, with real examples |
 | 4 | `04-first-client-plan.md` | 14-day plan, day by day |
 | 5 | `05-client-system.md` | Contract, onboarding, delivery, testimonial |
+| 6 | `06-live-jobs-2026-12-27.md` | **Live jobs + ready-to-send proposals (start here today)** |
 | — | `pipeline.csv` | Track every pitch |
 
 ---
