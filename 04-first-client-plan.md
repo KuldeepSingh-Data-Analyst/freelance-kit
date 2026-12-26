@@ -1,44 +1,38 @@
 # 4 · First Client — 14-Day Plan
 
 Goal: **1 paying client (or 3 discovery calls) in 14 days.**
-Daily time needed: ~2 hours. Track every number in a simple sheet.
+Time needed: ~2 hours/day. Log everything in `pipeline.csv`.
 
 ---
 
 ## Where to find clients (ranked by speed)
 
-| # | Channel | Why | How |
+| # | Channel | Why | Daily dose |
 |---|---|---|---|
-| 1 | **Agencies (white-label)** | already have clients, buy fast | LinkedIn search "founder [niche] agency", DM 10/day |
-| 2 | **Upwork** | buyers have money ready | 5 proposals/day, under 80 words |
-| 3 | **Local businesses** | low competition | walk in / WhatsApp / call 5/day |
-| 4 | **Facebook / Reddit / Discord groups** | active requests | search "[niche] freelance" in groups, reply to "looking for" posts |
-| 5 | **Fiverr** | passive | publish 3 gigs, be active 10 min/day |
-| 6 | **Your network** | fastest "yes" of all | message every ex-colleague / classmate / friend who runs a business |
+| 1 | **Your network** | fastest yes of all | 10 messages on day 1 |
+| 2 | **Local businesses** (shops, clinics, gyms, distributors, coaching centres) | no competition, they know you | 5 WhatsApp / walk-ins |
+| 3 | **Agencies** (CA firms, marketing, bookkeeping) | monthly recurring need | 5 LinkedIn DMs |
+| 4 | **Upwork** | buyer has money ready | 5 proposals |
+| 5 | **Fiverr** | passive | publish 3 gigs, check daily |
+| 6 | **Reddit / Facebook groups** | people asking for help now | reply to 3 "help me with this sheet" posts |
 
-> **Do channel 6 on Day 1.** Someone you already know will often say yes at a
-> discounted price — that's your first testimonial, which unlocks the rest.
+> **Day 1 must be channel 1.** Message every ex-colleague, classmate, relative
+> with a business, and anyone you've ever helped with Excel. One of them will say
+> yes at a discounted price → that's your first testimonial.
 
 ---
 
 ## Daily routine (repeat 14×)
 
-**Block 1 — Outreach (60 min)**
-- 10 cold DMs / emails + 5 Upwork proposals
-- Personalise the first line of every one
+**Block 1 — Outreach (60 min):** 10 DMs/emails + 5 Upwork proposals. Personalise line 1.
+**Block 2 — Reply & follow up (30 min):** reply to every response within 1 hour.
+**Block 3 — Proof (30 min):** build 1 new sample or improve the portfolio page.
 
-**Block 2 — Reply & follow up (30 min)**
-- Reply to every response within 1 hour during your working hours
-- Send scheduled follow-ups from your sheet
-
-**Block 3 — Build / proof (30 min)**
-- Make 1 new sample piece or improve your portfolio page
-
-**End of day — log:** pitches sent / replies / calls / disposals.
+**End of day:** log pitches sent / replies / calls / deals.
 
 ---
 
-## Pitch-volume target
+## Pitch volume target
 
 | Day | Pitches (cumulative) | Expected |
 |---|---|---|
@@ -47,37 +41,55 @@ Daily time needed: ~2 hours. Track every number in a simple sheet.
 | 8–11 | 110 | 1–2 calls |
 | 12–14 | 140 | **first client** |
 
-If you've hit 60 pitches with zero replies → your message is the problem, not the market.
-Fix the first line. If replies but no calls → your price/offer is unclear: state one package price.
-If calls but no sign → you're not asking for the decision. Use the closing line in `03` template G.
+**Diagnose by the numbers:**
+- 60 pitches, **0 replies** → your first line is the problem. Fix the message.
+- Replies but **no calls** → your price/offer is unclear. State one package price.
+- Calls but **no yes** → you're not asking for the decision. Use the closing line in `03` §G.
 
 ---
 
-## The 5 mistakes that kill first-client chances
+## The 5 mistakes that kill your first client
 
-1. **Too general.** "I can do anything digital." → Pick one service, one client type.
-2. **Long proposals.** Clients skim. Under 150 words, always.
-3. **No price shown.** "Contact me for pricing" = tyre-kickers only.
+1. **Listing 8 skills.** "I do Python, SQL, ML, Informatica, n8n, Power BI..." → pick ONE front door.
+2. **Long proposals.** Under 150 words, always.
+3. **No price shown.** "Contact me for pricing" attracts only tyre-kickers.
 4. **Slow replies.** First responder wins ~40% of deals.
-5. **No portfolio link.** One link, always included, must load in 2 seconds.
+5. **No portfolio link.** One link, always. Yours is already live — use it.
 
 ---
 
 ## Day-by-day checklist
 
 ```
-Day 1  ☐ Fill 00-positioning  ☐ Message 10 people you know  ☐ Start sheet
-Day 2  ☐ Build 1 sample piece ☐ Host portfolio page
-Day 3  ☐ Upwork + Fiverr profile live (using 01-profiles copy)
-Day 4  ☐ 3 packages live with prices (02-packages-pricing)
-Day 5  ☐ 10 pitches ☐ 1 LinkedIn post
-Day 6  ☐ 15 pitches ☐ follow-ups
-Day 7  ☐ Review analytics → keep the best channel, drop the worst
-Day 8  ☐ 15 pitches ☐ walk-in/WhatsApp 5 local businesses
-Day 9  ☐ 15 pitches ☐ post #2
-Day 10 ☐ 15 pitches ☐ offer 50% off first project for agency test
-Day 11 ☐ 15 pitches ☐ follow-ups
-Day 12 ☐ Discovery calls ☐ send written proposal same day
-Day 13 ☐ Invoice first client (50% upfront) ☐ contract signed
-Day 14 ☐ Deliver ☐ ask for testimonial ☐ ask for referral
+Day 1  ☐ Pick ONE offer (00-positioning)  ☐ Message 10 people you know  ☐ Start pipeline.csv
+Day 2  ☐ Add portfolio links to Upwork/Fiverr  ☐ Make 1 sample dashboard for a local business
+Day 3  ☐ Upwork profile live (01-profiles copy)  ☐ LinkedIn headline + About updated
+Day 4  ☐ 3 Fiverr gigs published (02-pricing packages)
+Day 5  ☐ 10 pitches  ☐ LinkedIn post #1 (dashboard screenshot)
+Day 6  ☐ 15 pitches  ☐ 5 local business WhatsApp messages
+Day 7  ☐ Review: which channel replied? Double down on it
+Day 8  ☐ 15 pitches  ☐ 5 agency DMs (white-label pitch)
+Day 9  ☐ 15 pitches  ☐ LinkedIn post #2 (before/after cleaning)
+Day 10 ☐ 15 pitches  ☐ offer 50% off first project to one agency
+Day 11 ☐ 15 pitches  ☐ follow-ups on everything older than 2 days
+Day 12 ☐ Discovery calls  ☐ send written scope same day
+Day 13 ☐ Invoice first client (50% upfront)  ☐ contract signed
+Day 14 ☐ Deliver early  ☐ ask for testimonial  ☐ ask for referral + retainer
+```
+
+---
+
+## Your first client could be a message away
+
+Send this to 10 people you know **today**:
+
+```
+Hey [NAME] — I've started taking freelance work as a data analyst
+(Excel reports, Power BI dashboards, data cleaning).
+
+If you or anyone you know is still making reports by hand or has messy
+spreadsheets, I'll do the first one for ₹2,500 and turn it around in 2 days.
+Portfolio: https://kuldeepsingh-data-analyst.github.io/kuldeep-portfolio/
+
+Know anyone I should talk to? 🙏
 ```
