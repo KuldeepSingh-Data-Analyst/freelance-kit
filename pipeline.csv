@@ -1,2 +1,1 @@
-date,channel,name,company,contact,submitted,status,next_followup,notes
-2026-12-27,,,,,,,,example row - delete
+date,channel,name,company,contact,offer_pitched,price_quoted,status,next_followup,notes
