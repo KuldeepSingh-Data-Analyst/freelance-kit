@@ -1,5 +1,8 @@
 # 5 · Client System — contract, onboarding, delivery, testimonials
 
+**Your details:** Kuldeep Singh · professiionaldev@gmail.com · +91 96285 02881
+Portfolio: https://kuldeepsingh-data-analyst.github.io/kuldeep-portfolio/
+
 ## ✅ Before the project starts (never skip)
 
 1. **Written scope** — what's included, what's NOT, deadline, revision count, price.
