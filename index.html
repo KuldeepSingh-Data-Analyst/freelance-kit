@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--
+  FREELANCE PORTFOLIO / OFFER PAGE
+  Replace every [BRACKET] then upload this single file to netlify.com/drop (free, 30 seconds).
+  You'll get a link like yourname.netlify.app — put it in every proposal.
+-->
+<title>[YOUR NAME] — [SERVICE] for [CLIENT TYPE]</title>
+<style>
+  :root{--bg:#0b0f19;--card:#131a2a;--line:#1f2b45;--txt:#e8eefc;--mut:#8fa3c8;--acc:#4f8cff;--acc2:#7cf0c4}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+  a{color:var(--acc);text-decoration:none}
+  .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+  .logo{font-weight:700;letter-spacing:.3px}
+  .btn{display:inline-block;background:var(--acc);color:#06101f;font-weight:700;padding:12px 20px;border-radius:10px}
+  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+  .hero{padding:74px 0 60px}
+  .tag{display:inline-block;font-size:13px;color:var(--acc2);border:1px solid #21406b;background:#0f1c30;padding:5px 12px;border-radius:99px;margin-bottom:20px}
+  h1{font-size:clamp(30px,5vw,50px);line-height:1.12;letter-spacing:-1px}
+  h1 span{color:var(--acc)}
+  .sub{color:var(--mut);font-size:19px;max-width:640px;margin:18px 0 30px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .stats{display:flex;gap:36px;flex-wrap:wrap;margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
+  .stats b{display:block;font-size:26px;color:var(--acc2)}
+  .stats small{color:var(--mut)}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:26px;margin-bottom:8px}
+  .lead{color:var(--mut);margin-bottom:30px}
+  .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .card h3{font-size:18px;margin-bottom:8px}
+  .card p{color:var(--mut);font-size:15px}
+  .price{font-size:22px;font-weight:700;color:var(--acc2);margin:10px 0}
+  .card ul{list-style:none;margin-top:14px;font-size:14px;color:var(--mut)}
+  .card ul li{padding:5px 0}
+  .card ul li:before{content:"✓ ";color:var(--acc)}
+  .hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+  .badge{float:right;font-size:11px;background:var(--acc);color:#06101f;padding:2px 8px;border-radius:99px;font-weight:700}
+  .work{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .work a{display:block;background:linear-gradient(160deg,#16223b,#101828);border:1px solid var(--line);border-radius:12px;padding:20px;min-height:150px}
+  .work h3{font-size:16px;margin-bottom:6px}
+  .work p{color:var(--mut);font-size:14px}
+  ol.steps{counter-reset:s;list-style:none}
+  ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px;color:var(--mut)}
+  ol.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:8px;background:var(--acc);color:#06101f;font-weight:700;display:grid;place-items:center}
+  ol.steps b{color:var(--txt);display:block}
+  blockquote{background:var(--card);border-left:3px solid var(--acc2);border-radius:0 12px 12px 0;padding:20px 24px;color:var(--mut);font-size:15px;margin-bottom:14px}
+  blockquote b{display:block;color:var(--txt);font-size:14px;margin-top:10px}
+  footer{padding:56px 0;text-align:center;border-top:1px solid var(--line)}
+  footer p{color:var(--mut);margin-bottom:20px}
+  .links{color:var(--mut);font-size:14px;margin-top:26px}
+  @media(max-width:600px){.hero{padding:48px 0 40px}.stats{gap:24px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;width:100%">
+    <div class="logo">[YOUR NAME]</div>
+    <a class="btn" href="#contact">Work with me</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="tag">● available for [1–2] new clients this month</div>
+    <h1>I help <span>[client type]</span> get [outcome] — without [their pain].</h1>
+    <p class="sub">[One sentence about how you do it, in plain language. No jargon.]</p>
+    <div class="cta">
+      <a class="btn" href="#contact">Get a free quote</a>
+      <a class="btn ghost" href="#work">See my work</a>
+    </div>
+    <div class="stats">
+      <div><b>[20+]</b><small>projects delivered</small></div>
+      <div><b>[48h]</b><small>average turnaround</small></div>
+      <div><b>[100%]</b><small>on-time delivery</small></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <h2>What I do</h2>
+    <p class="lead">Pick the package that fits — or message me and I'll tell you which one you need.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Starter</h3>
+        <div class="price">$[99]</div>
+        <p>For your first project or a single deliverable.</p>
+        <ul><li>[Deliverable 1]</li><li>[Deliverable 2]</li><li>[2] revisions</li><li>[2] days</li></ul>
+      </div>
+      <div class="card hot">
+        <span class="badge">MOST POPULAR</span>
+        <h3>Growth</h3>
+        <div class="price">$[299]</div>
+        <p>For [client type] who need consistent output.</p>
+        <ul><li>Everything in Starter</li><li>[3x deliverables]</li><li>[4] revisions</li><li>Strategy call included</li></ul>
+      </div>
+      <div class="card">
+        <h3>Full Service</h3>
+        <div class="price">$[699]</div>
+        <p>Done-for-you, end to end.</p>
+        <ul><li>Everything in Growth</li><li>[Extra service]</li><li>Priority turnaround</li><li>Monthly retainer option</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Recent work</h2>
+    <p class="lead">Real projects, real results. [Or: "concept projects I made to show my approach."]</p>
+    <div class="work">
+      <a href="#"><h3>[Project 1]</h3><p>[Client type] — [result or what you made].</p></a>
+      <a href="#"><h3>[Project 2]</h3><p>[Client type] — [result or what you made].</p></a>
+      <a href="#"><h3>[Project 3]</h3><p>[Client type] — [result or what you made].</p></a>
+      <a href="#"><h3>[Project 4]</h3><p>[Client type] — [result or what you made].</p></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <p class="lead">Simple, no surprises.</p>
+    <ol class="steps">
+      <li><b>You tell me what you need</b>15-minute chat or a few messages — I'll tell you honestly if I can help.</li>
+      <li><b>You get a clear plan + price</b>Written scope, deadline and fixed price. 50% to start, 50% on delivery.</li>
+      <li><b>I deliver, you review</b>First version in [X] days, then we refine it until it's right.</li>
+      <li><b>You get the final files</b>Organised, ready to use — plus support if anything needs tweaking.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>What clients say</h2>
+    <blockquote>"[Client testimonial — what I did and how it went.]"<b>— [CLIENT NAME], [Role @ Company]</b></blockquote>
+    <blockquote>"[Second testimonial — different client or friend you helped.]"<b>— [CLIENT NAME], [Company]</b></blockquote>
+  </section>
+
+  <footer id="contact">
+    <h2>Let's get started</h2>
+    <p>Tell me what you need — I usually reply within a couple of hours.</p>
+    <div class="cta" style="justify-content:center">
+      <a class="btn" href="mailto:[you@email.com]">✉️ [you@email.com]</a>
+      <a class="btn ghost" href="https://wa.me/[countrycode+number]">💬 WhatsApp</a>
+    </div>
+    <div class="links">[YOUR NAME] · [Location] · <a href="#">LinkedIn</a> · <a href="#">Upwork</a></div>
+  </footer>
+
+</main>
+</body>
+</html>
