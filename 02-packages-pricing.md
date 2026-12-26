@@ -12,13 +12,19 @@ The ×2 covers revisions, calls, admin, and tax. Beginners forget those and work
 | Paid & confident (3+ testimonials) | normal rate | ₹6,000–₹20,000 | $100–$250 |
 | Specialist (waitlist) | niche known | ₹25,000+ | $400+ |
 
-**Never go below ₹2,500 / $50 for a project.** Too cheap = bad clients + no respect.
+**You already publish ₹1,200 for SQL and ₹1,500 for Excel.** That's fine for a first
+project, but treat it as an *intro* price: after 3 projects, raise to ₹2,500–₹4,000.
+Never go below ₹1,200 — that's your absolute floor.
 
 ---
 
 ## Your 3 packages
 
-### 🟢 Starter — "Quick Fix" · ₹4,000 / $50
+> ⚠️ **Keep these numbers identical to the prices on your portfolio site**
+> (Excel from ₹1,500 · Python from ₹2,000 · Power BI from ₹3,500 · SQL from ₹1,200).
+> Never let a client see two different prices. If you raise them, update both.
+
+### 🟢 Starter — "Quick Fix" · ₹1,500–₹4,000
 - **For:** one messy file, one clean result
 - **Includes:** clean 1 dataset (or 1 Excel report), 1 chart sheet, 2 revisions
 - **Delivery:** 2 days
